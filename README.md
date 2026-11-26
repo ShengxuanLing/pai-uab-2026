@@ -6,7 +6,7 @@ Aquí aniré pujant els exercicis que vagi fent al llarg del curs.
 ## Estructura
 - 01_HTML: Exercicis bàsics d'HTML
 - 02_CSS: Estils CSS
-- 03_JavaScript: Exercicis de JavaScript
+- 03_JavaScript: Exercicis de JavaScript (funcions, objectes, DOM)
 - 04_Formularis_i_DOM: Exercici de formularis i DOM (tema 09)
 
 ---
