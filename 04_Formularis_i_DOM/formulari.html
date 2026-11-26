@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>Formularis i DOM</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  #nom { color: #999; }
+  #comentaris { width: 260px; height: 80px; }
+</style>
+</head>
+<body>
+
+<h2>Formulari</h2>
+
+<form name="formulari">
+  Nom:
+  <input type="text" name="Nom" id="nom" value="Escriu el teu nom"
+         onclick="netejaNom()" onblur="mostraNom()">
+  <br><br>
+
+  Afegir comentaris:
+  <input type="checkbox" id="checkComentaris" onclick="comprovaComentaris()">
+  <br><br>
+
+  <textarea id="comentaris" disabled>Escriu aqu els teus comentaris</textarea>
+  <br><br>
+
+  <button type="button" id="enviar" onclick="enviar()">Enviar</button>
+</form>
+
+<script>
+// pas 2: clic al camp nom -> esborra el text i posa color negre
+function netejaNom() {
+  var camp = document.formulari.Nom;
+  camp.value = "";
+  camp.style.color = "black";
+}
+
+// pas 3: en sortir del camp, copia el valor a la consola
+function mostraNom() {
+  console.log("Nom:", document.formulari.Nom.value);
+}
+
+// pas 4 i 5: checkbox obre/tanca el textarea
+function comprovaComentaris() {
+  var check = document.getElementById("checkComentaris");
+  var textarea = document.getElementById("comentaris");
+  textarea.disabled = !check.checked;
+}
+
+// pas 6: comprovacions quan apretem Enviar
+function enviar() {
+  var camp = document.formulari.Nom;
+  var valor = camp.value;
+  var check = document.getElementById("checkComentaris");
+  var textarea = document.getElementById("comentaris");
+
+  // pot ser que no hagi fet clic i encara digui "Escriu el teu nom",
+  // o que hagi fet clic perb no hagi escrit res
+  if (valor == "" || valor == "Escriu el teu nom") {
+    camp.value = "Escriu un nom";
+    camp.style.color = "red";
+    return;
+  }
+
+  // si no vol afegir comentaris, repetim el nom 10 cops al textarea
+  if (!check.checked) {
+    var tot = "";
+    for (var i = 0; i < 10; i++) {
+      tot = tot + valor + " ";
+    }
+    textarea.value = tot;
+  }
+
+  // amaguem el boto perque no es pugui tornar a apretar
+  document.getElementById("enviar").style.visibility = "hidden";
+}
+</script>
+
+</body>
+</html>

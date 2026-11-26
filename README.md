@@ -7,6 +7,7 @@ Aquí aniré pujant els exercicis que vagi fent al llarg del curs.
 - 01_HTML: Exercicis bàsics d'HTML
 - 02_CSS: Estils CSS
 - 03_JavaScript: Exercicis de JavaScript
+- 04_Formularis_i_DOM: Exercici de formularis i DOM (tema 09)
 
 ---
-Rafael Delgado - Enginyeria UAB
+Shengxuan Ling - Enginyeria UAB
