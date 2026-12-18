@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8">
+    <title>Exercici 6.2 - Formularis</title>
+    <link rel="stylesheet" href="estils.css">
+</head>
+<body>
+
+<h2>Exercici 6.2</h2>
+
+<!-- Formulari i -->
+<form id="form1" name="form1" class="formulari">
+    <label for="nom">First name:</label>
+    <input type="text" id="nom" name="nom" value="Mickey"><br>
+
+    <label for="cognom">Last name:</label>
+    <input type="text" id="cognom" name="cognom" value="Mouse"><br>
+
+    <button type="button" onclick="executarF1()">Enviar formulari</button>
+</form>
+
+<!-- Formulari ii -->
+<form id="form2" name="form2" class="formulari">
+    <input type="radio" id="r2si" name="resposta2" value="Si" checked>
+    <label class="opcio" for="r2si">Sí</label>
+
+    <input type="radio" id="r2no" name="resposta2" value="No">
+    <label class="opcio" for="r2no">No</label>
+
+    <input type="radio" id="r2ns" name="resposta2" value="NS/NC">
+    <label class="opcio" for="r2ns">NS/NC</label><br>
+
+    <button type="button" onclick="executarF2()">Enviar formulari</button>
+</form>
+
+<!-- Formulari iii -->
+<form id="form3" name="form3" class="formulari">
+    <input type="checkbox" id="c3si" name="resposta3" value="Si" checked>
+    <label class="opcio" for="c3si">Sí</label>
+
+    <input type="checkbox" id="c3no" name="resposta3" value="No">
+    <label class="opcio" for="c3no">No</label><br>
+
+    <button type="button" onclick="executarF3()">Enviar formulari</button>
+</form>
+
+<!-- Formulari iv -->
+<form id="form4" name="form4" class="formulari">
+    <label for="llista4">Resposta:</label>
+    <select id="llista4" name="llista4">
+        <option value="Si">Sí</option>
+        <option value="No">No</option>
+        <option value="NS/NC">NS/NC</option>
+    </select><br>
+
+    <button type="button" onclick="executarF4()">Enviar formulari</button>
+</form>
+
+<script src="exercici62.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.formulari {
+    width: 480px;
+    margin: 25px auto;
+    padding: 18px 22px;
+    background-color: #eaf4fb;
+    border: 2px solid #7fb2d6;
+    border-radius: 10px;
+}
+
+.formulari label {
+    display: inline-block;
+    width: 95px;
+    margin-bottom: 8px;
+}
+
+.formulari .opcio {
+    display: inline-block;
+    width: auto;
+    margin-right: 12px;
+}
+
+.formulari button {
+    margin-top: 10px;
+    padding: 5px 12px;
+}
+
+.missatge {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #1a6b2f;
+}
